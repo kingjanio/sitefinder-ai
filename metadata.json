@@ -1,0 +1,7 @@
+{
+  "name": "SiteFinder SaaS",
+  "description": "Encontre empresas locais sem sites para oferecer seus serviços digitais.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
